@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kongga12 · 만든 게임들</title>
+<meta name="description" content="혼자 기획하고 만드는 웹 게임 모음">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/">kongga12</a>
+    <nav><a href="/" aria-current="page">게임</a><a href="https://github.com/kongga12">GitHub</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>직접 기획하고 만드는<br>웹 게임들</h1>
+    <p>브라우저에서 바로 돌아가는 게임을 만듭니다. 설치 없이, 휴대폰에서도.</p>
+    <p class="wip">모든 프로젝트가 아직 개발 중입니다. 화면과 내용은 계속 바뀌고, 플레이할 수 있는 게임도 테스트 버전이라 진행 상황이 초기화될 수 있습니다.</p>
+  </section>
+
+  <section class="games">
+    <article class="game">
+      <div class="shot"><img src="img/fate-wheel.jpg" alt="Fate Wheel 마을 화면. 기와집과 꽃나무 사이에 2등신 무사 캐릭터가 서 있다" loading="lazy"></div>
+      <div class="body">
+        <div class="meta"><span class="status live">지인 테스트 중</span><span>멀티플레이</span></div>
+        <h2>Fate Wheel</h2>
+        <div class="genre">동양풍 도트 실시간 액션 RPG</div>
+        <p class="desc">여섯 번의 물음에 답하면 괘가 그어지고, 그 괘가 캐릭터의 오행을 정합니다. 무사와 술사 네 직업 중 하나로 마을에서 출발해 사냥터와 던전, 천명탑 10층을 친구와 함께 오릅니다.</p>
+        <ul class="stack"><li>Next.js</li><li>Three.js</li><li>Colyseus</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+        <div class="actions"><a class="btn play" href="https://play.chororo.net">플레이</a><a class="btn" href="projects/fate-wheel/">자세히 보기</a></div>
+      </div>
+    </article>
+
+    <article class="game">
+      <div class="shot"><img src="img/totem-pantheon.jpg" alt="토템 부족 화면. 숲에 둘러싸인 들판 위에 오두막과 사람들이 모인 마을이 있다" loading="lazy"></div>
+      <div class="body">
+        <div class="meta"><span class="status">개발 중</span><span>싱글플레이</span></div>
+        <h2>토템 판테온</h2>
+        <div class="genre">부족을 이끄는 실시간 신 게임</div>
+        <p class="desc">한 대륙에 사는 인간 부족들은 저마다 토템 동물을 섬깁니다. 신이 되어 내 부족에게 단비와 벼락 같은 권능을 내리고, 이웃 부족과의 동맹과 전쟁 속에서 부족을 키웁니다.</p>
+        <ul class="stack"><li>Next.js</li><li>TypeScript</li><li>Canvas</li></ul>
+        <div class="actions"><a class="btn" href="projects/totem-pantheon/">자세히 보기</a></div>
+      </div>
+    </article>
+
+    <article class="game">
+      <div class="shot"><img src="img/hideverse.jpg" alt="하이드버스 프롭 헌트 화면. 도망자 캐릭터 위에 남은 시간과 역할이 표시된다" loading="lazy"></div>
+      <div class="body">
+        <div class="meta"><span class="status">개발 중</span><span>멀티플레이</span></div>
+        <h2>하이드버스</h2>
+        <div class="genre">로우폴리 3D 소셜 파티 게임</div>
+        <p class="desc">광장에 모인 사람들이 함께 판에 들어갑니다. 감옥과 구출이 오가는 경찰과 도둑, 맵의 물건으로 변신해 숨는 프롭 헌트를 브라우저에서 바로 즐깁니다.</p>
+        <ul class="stack"><li>Next.js</li><li>React Three Fiber</li><li>Colyseus</li><li>Rapier</li></ul>
+        <div class="actions"><a class="btn" href="projects/hideverse/">자세히 보기</a></div>
+      </div>
+    </article>
+
+    <article class="game">
+      <div class="shot"><img src="img/guildworks-town.jpg" alt="길드웍스 광산 마을. 성벽 안에 돌집과 광산 입구, 시장, 창고가 있고 주민들이 오간다" loading="lazy"></div>
+      <div class="body">
+        <div class="meta"><span class="status">초기 개발</span><span>비동기 멀티플레이</span></div>
+        <h2>길드웍스 <small>Guildworks</small></h2>
+        <div class="genre">생활·경제 샌드박스 RPG</div>
+        <p class="desc">채집, 제작, 운송, 전투를 각자 나눠 맡는 플레이어 경제가 중심입니다. 광산, 농업, 상업, 요새의 네 도시 사이로 짐을 나르고, 시장에서 사고팔고, 거점을 두고 겨룹니다.</p>
+        <p class="note">경제 규칙과 게임 화면을 함께 다듬는 단계입니다. 아직 외부에 공개하지 않았습니다.</p>
+        <ul class="stack"><li>Next.js</li><li>PixiJS</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+        <div class="actions"><a class="btn" href="projects/guildworks/">자세히 보기</a></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="others">
+    <h3>그 밖에 만든 것</h3>
+    <article class="game">
+      <div class="shot"><img src="img/saju-bti.jpg" alt="사주BTI 첫 화면. 별을 든 캐릭터 그림 옆에 운명 캐릭터 찾기 버튼이 있다" loading="lazy"></div>
+      <div class="body">
+        <div class="meta"><span class="status live">공개 테스트 중</span><span>웹 서비스</span></div>
+        <h2>사주BTI</h2>
+        <div class="genre">운명 캐릭터 명함 만들기</div>
+        <p class="desc">생일과 MBTI로 나만의 운명 캐릭터를 찾아 명함으로 만들어 줍니다. 질문 다섯 개, 1분이면 충분합니다. 지인을 초대해 서로의 명함을 모을 수 있습니다.</p>
+        <ul class="stack"><li>Next.js</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+        <div class="actions"><a class="btn play" href="https://sajubti.chororo.net">바로 해보기</a></div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 kongga12</span><a href="https://github.com/kongga12">github.com/kongga12</a></div>
+</footer>
+</body>
+</html>
